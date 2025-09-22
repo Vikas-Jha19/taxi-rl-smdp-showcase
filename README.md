@@ -115,7 +115,7 @@ taxi-rl-smdp-showcase/
 
 **Vikas Jha**  
 - **Demo**: [https://huggingface.co/spaces/vikasjha19/taxi-rl-smdp-showcase](https://huggingface.co/spaces/vikasjha19/taxi-rl-smdp-showcase)  
-- **GitHub**: [vikasjha19](https://github.com/vikasjha19)  
+- **GitHub**: [Vikas-Jha19](https://github.com/Vikas-Jha19)  
 
 ## License
 
@@ -126,3 +126,4 @@ Apache 2.0 License – See LICENSE file for details.
 **⭐ Star this repository if you find it useful!**  
 
 **🚀 Try the live demo**: [https://huggingface.co/spaces/vikasjha19/taxi-rl-smdp-showcase](https://huggingface.co/spaces/vikasjha19/taxi-rl-smdp-showcase)
+
